@@ -3,7 +3,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://kalokarn.my.id",
+  site: "https://www.kalokarn.my.id",
 
   trailingSlash: "always",
 

@@ -5,7 +5,7 @@ export const siteConfig = {
 
   description: "kaloka's personal homepage.",
 
-  url: "https://kalokarn.my.id",
+  url: "https://www.kalokarn.my.id",
 
   locale: "id_ID",
   language: "id",
