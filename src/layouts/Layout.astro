@@ -1,34 +1,74 @@
-
 ---
 import "../styles/global.css";
+import SEO from "../components/SEO.astro";
+import { siteConfig } from "../config/site";
 
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
+  noindex?: boolean;
+  type?: "website" | "article" | "profile";
 }
 
 const {
-  title = "Kaloka — Personal Edition",
-  description = "A little corner of the internet belonging to Kaloka.",
+  title,
+  description,
+  image,
+  noindex = false,
+  type = "website",
 } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={siteConfig.language}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f2eb" />
-    <meta name="description" content={description} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no" />
 
-    <title>{title}</title>
+    <SEO
+      title={title}
+      description={description}
+      image={image}
+      noindex={noindex}
+      type={type}
+    />
+
+    <meta
+      name="theme-color"
+      content={siteConfig.appearance.themeColor}
+    />
+
+    <meta
+      name="color-scheme"
+      content={siteConfig.appearance.colorScheme}
+    />
+
+    <link
+      rel="icon"
+      href={siteConfig.assets.favicon16}
+      type="image/png"
+      sizes="16x16"
+    />
+    <link rel="icon" href={siteConfig.assets.favicon32} type="image/png" sizes="32x32" />
+    <link rel="shortcut icon" href={siteConfig.assets.favicon} />
+
+    <link
+      rel="apple-touch-icon"
+      href={siteConfig.assets.appleTouchIcon}
+    />
+
+    <link rel="manifest" href={siteConfig.assets.manifest} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
-      rel="stylesheet"
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
     />
+
   </head>
 
   <body class="bg-paper font-sans text-ink antialiased">

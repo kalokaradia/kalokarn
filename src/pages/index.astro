@@ -3,8 +3,8 @@
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="Kaloka">
-  <div class="min-h-screen px-6">
+<Layout description="kaloka's personal homepage." noindex={false}>
+  <div class="min-h-screen px-6 *:lowercase">
     <!-- Header -->
     <header class="mx-auto flex max-w-6xl items-center justify-between py-6">
       <a href="/" class="flex items-center gap-1 font-sans text-base font-bold tracking-tight">
@@ -15,7 +15,7 @@ import Layout from "../layouts/Layout.astro";
       <button
         id="theme-toggle"
         type="button"
-        aria-label="Ganti tema"
+        aria-label="change theme"
         class="flex h-9 w-9 items-center justify-center rounded-full border border-ink/10 transition-colors hover:border-accent hover:text-accent"
       >
         <svg id="sun-icon" class="hidden h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -40,11 +40,11 @@ import Layout from "../layouts/Layout.astro";
 
         <div class="mt-5 space-y-2 font-mono text-[13px] leading-[1.9] text-ink/90 sm:text-sm">
           <p>
-            i'm a web developer and student from Indonesia. i enjoy building things for the web and exploring new technologies.
+            i'm a web developer and student from indonesia. i enjoy building things for the web and exploring new technologies.
           </p>
 
 					<p>
-						I'm currently a student at{" "}
+						i'm currently a student at{" "}
 						<a
 							href="https://smpn1purworejo.sch.id/"
 							target="_blank"
@@ -81,7 +81,7 @@ import Layout from "../layouts/Layout.astro";
 
       <!-- Tech stack -->
       <section class="mt-16">
-        <h2 class="text-xs font-medium uppercase tracking-wide text-ink/50">
+        <h2 class="text-xs font-medium tracking-wide text-ink/50">
           tech stack
         </h2>
 
@@ -110,7 +110,7 @@ import Layout from "../layouts/Layout.astro";
 
       <!-- Social -->
       <section class="mt-16">
-        <h2 class="text-xs font-medium uppercase tracking-wide text-ink/50">
+        <h2 class="text-xs font-medium tracking-wide text-ink/50">
           Find me on
         </h2>
 
@@ -130,13 +130,13 @@ import Layout from "../layouts/Layout.astro";
 
       <!-- Contact -->
       <section class="mt-16">
-        <h2 class="text-xs font-medium uppercase tracking-wide text-ink/50">
+        <h2 class="text-xs font-medium tracking-wide text-ink/50">
           get in touch
         </h2>
 
         <div class="mt-4 space-y-2 font-mono text-[13px] leading-relaxed sm:text-sm">
           <p>
-						You can reach me via {" "}
+						you can reach me via {" "}
             <a href="mailto:kalokaradia@gmail.com" class="text-accent underline decoration-accent/40 underline-offset-4">
               email
             </a>.
@@ -167,7 +167,7 @@ import Layout from "../layouts/Layout.astro";
 
     toggle?.setAttribute(
       "aria-label",
-      theme === "dark" ? "Gunakan tema terang" : "Gunakan tema gelap"
+      theme === "dark" ? "use light theme" : "use dark theme"
     );
   };
 
