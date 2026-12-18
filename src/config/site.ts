@@ -1,9 +1,10 @@
 
 export const siteConfig = {
   name: "kaloka",
-  title: "kaloka — personal edition",
+  title: "kaloka — student, web developer & technology enthusiast",
 
-  description: "kaloka's personal homepage.",
+  description:
+    "the personal homepage of kaloka, a student and web developer interested in programming, technology, and building things for the web. explore his interests, experiments, and journey through code.",
 
   url: "https://www.kalokarn.my.id",
 
@@ -14,7 +15,7 @@ export const siteConfig = {
   author: {
     name: "Kaloka Radia Nanda",
     email: "kalokaradia@gmail.com",
-    image: "/images/og-image.png",
+    image: "/images/android-chrome-512x512.png",
     bio: "personal homepage of kaloka.",
   },
 
